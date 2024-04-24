@@ -1,1 +1,9 @@
-Welcome to the warmup-exercise wiki!
+# Sentiment Rating Widget Documentation
+
+## HTML
+
+## CSS
+
+## JavaScript
+
+### Testing
