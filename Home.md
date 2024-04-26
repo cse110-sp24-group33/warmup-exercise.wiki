@@ -1,9 +1,5 @@
 # Sentiment Rating Widget Documentation
 
-## HTML
+## Developer Documentation
 
-## CSS
-
-## JavaScript
-
-### Testing
+## User Documentation
