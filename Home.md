@@ -10,7 +10,7 @@ The **two main functionalities** of this app are:
 
 1. The ability to choose an emotion from 5   available options that scale from "Upset" all the way to "Joyful." 
 
-    ![Image](/inputEmotionPhoto.png) 
+    ![Image](https://github.com/cse110-sp24-group33/warmup-exercise/raw/main/inputEmotionPhoto.png) 
 
     To use this feature, select one of the visible faces with your mouse, (you will see the word describing the emotion change from black to the color of the corresponding face). Then click the submit button directly below to save your answer. 
 
@@ -19,7 +19,7 @@ The **two main functionalities** of this app are:
 
 2. The ability to view a percentage breakdown of your emotional range over multiple submissions.
 
-    ![Image](/sentimentBreakdownPhoto.png)
+    ![Image](https://github.com/cse110-sp24-group33/warmup-exercise/raw/main/isentimentBreakdownPhoto.png)
 
     Each individual submission of an emotion will contribute to this breakdown, such that the percentage displayed above *emotion y*, for instance, represents the **fraction of all submissions that contained emotion y**. So on and so forth for all 5 available emotions.
 
