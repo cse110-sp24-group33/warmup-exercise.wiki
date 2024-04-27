@@ -19,7 +19,7 @@ The **two main functionalities** of this app are:
 
 2. The ability to view a percentage breakdown of your emotional range over multiple submissions.
 
-    ![Image](https://github.com/cse110-sp24-group33/warmup-exercise/raw/main/isentimentBreakdownPhoto.png)
+    ![Image](https://github.com/cse110-sp24-group33/warmup-exercise/raw/main/sentimentBreakdownPhoto.png)
 
     Each individual submission of an emotion will contribute to this breakdown, such that the percentage displayed above *emotion y*, for instance, represents the **fraction of all submissions that contained emotion y**. So on and so forth for all 5 available emotions.
 
